@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Exclusive MensRoom | Wigan Barbershop</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: #0e1014; color: #f6f7f9; line-height: 1.6; }
+    nav { position: sticky; top: 0; background: #14171f; border-bottom: 1px solid #2a303d; padding: 14px 20px; z-index: 10; }
+    .inner { max-width: 1000px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .brand { font-weight: 800; color: #fff; text-decoration: none; }
+    .btn { background: #e0b15e; color: #111; font-weight: 700; padding: 10px 18px; border-radius: 8px; text-decoration: none; display: inline-block; border: none; cursor: pointer; }
+    .btn-dark { background: #1e232e; color: #fff; border: 1px solid #323949; font-weight: 600; padding: 10px 18px; border-radius: 8px; text-decoration: none; display: inline-block; }
+    .hero { max-width: 1000px; margin: 0 auto; padding: 64px 20px; }
+    .badge { display: inline-block; background: #1b202b; border: 1px solid #2e3647; color: #e0b15e; padding: 5px 12px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; margin-bottom: 14px; }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.15; margin-bottom: 14px; }
+    .sub { color: #b8c2d1; max-width: 600px; margin-bottom: 24px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .wrap { max-width: 1000px; margin: 0 auto; padding: 24px 20px 56px; }
+    h2 { font-size: 1.5rem; margin-bottom: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card { background: #161920; border: 1px solid #2a303d; border-radius: 12px; padding: 20px; }
+    .top { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+    .price { color: #e0b15e; font-weight: 800; }
+    .card p { color: #a6b0c0; font-size: 0.93rem; }
+    footer { text-align: center; color: #8f99a8; border-top: 1px solid #2a303d; padding: 24px 20px; font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="inner">
+      <a class="brand" href="#">The Exclusive MensRoom</a>
+      <a class="btn" href="https://www.instagram.com/themensroom88" target="_blank" rel="noopener">Book Now</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="badge">4.9 ★ (465 Reviews) • Wigan, UK</div>
+    <h1>Precision mens grooming in Whelley, Wigan.</h1>
+    <p class="sub">The Exclusive MensRoom — 88 Wigan Rd, Whelley, Wigan WN1 3UA. Clean fades, classic cuts, and beard detailing.</p>
+    <div class="actions">
+      <a class="btn" href="https://www.instagram.com/themensroom88" target="_blank" rel="noopener">Book via Instagram</a>
+      <a class="btn-dark" href="tel:+447842799363">Call +44 7842 799363</a>
+      <a class="btn-dark" href="https://maps.app.goo.gl/ru48w9yj8tVGKMoR6" target="_blank" rel="noopener">Google Maps</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h2>Services &amp; Pricing</h2>
+    <div class="grid" style="margin-bottom: 36px;">
+      <div class="card"><div class="top"><h3>Skin Fade &amp; Finish</h3><span class="price">£19</span></div><p>Seamless blend with matte clay or natural styling finish.</p></div>
+      <div class="card"><div class="top"><h3>Scissor Cut &amp; Style</h3><span class="price">£18</span></div><p>Structured length, texture, and crisp neckline detailing.</p></div>
+      <div class="card"><div class="top"><h3>Beard Trim &amp; Razor Line</h3><span class="price">£13</span></div><p>Sharp contour shaping with conditioning oil treatment.</p></div>
+    </div>
+
+    <h2>Hours &amp; Location</h2>
+    <div class="grid">
+      <div class="card"><h3>Opening Hours</h3><p>Mon–Sat: 9:00 AM – 7:00 PM<br>Sun: 9:00 AM – 6:30 PM</p></div>
+      <div class="card"><h3>Address</h3><p>88 Wigan Rd, Whelley, Wigan WN1 3UA, UK</p></div>
+    </div>
+  </main>
+
+  <footer>The Exclusive MensRoom &bull; Wigan, UK</footer>
+</body>
+</html>
